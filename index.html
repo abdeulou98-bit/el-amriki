@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">  
+    <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>El Amriki</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=inter:wght@400;700;900&display=swap"  rel="stylesheet">
+
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0;}
+
+   body {
+    background: #0b0b0b;
+    color: #f5f5f5;
+    font-family: 'inter',sans-serif;
+
+   }
+ .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 
+    24px;
+ }
+
+
+.logo { font-weight: 900; font-size: 20px;}
+
+.menu-button {
+    background: none;
+    color:#f5f5f5;
+    border: 1px solid #f5f5f5;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.menu {display: none;}
+
+.menu.open {
+display: flex;
+flex-direction: column;
+gap:12px;
+position: absolute;
+top: 70px;
+right: 24px;
+background: #1a1a1a;
+padding:16px 24px;
+border-radius: 12px;
+
+}
+.menu a {color: #f5f5f5; text-decoration: none;}
+.hero {  text-align: center;padding: 120px 24px;}
+.hero h1 {font-size: 64px; font-weight: 900;}
+.hero p {color:#a0a0a0; margin: 16px 0 32px;}
+
+.button {
+    display: inline-block;
+    background: #c9a227;
+    color: #0b0b0b;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight:700;
+}
+.videos, .about{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 24px;
+}
+
+h2 {font-size: 32px; margin-bottom: 24px;}
+.video-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.thumb {
+    aspect-ratio: 16/9;
+    background: #1a1a1a;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+.about p {color:#a0a0a0;line-height: 1.6;}
+.footer {text-align: center;padding: 40px;color:#666;}
+@media (max-width:700px) {
+    .video-grid {grid-template-columns:1fr;}
+    .hero h1 {font-size: 40px;}
+}
+
+
+
+</style>
+
+    </head>
+<body>
+ <header class="header">
+    <div class="logo">El Amriki</div>
+<button class="menu-button">Menu</button>
+<nav class="menu">
+    <a href="#videos">videos</a>
+    <a href="#about">about</a>
+    <a href="#contact">contact</a>
+</nav>
+</header>
+
+<section class="hero">
+  <h1>El Amriki</h1>
+  <p>Real life in America, through Moroccan eyes.</p>
+  <a class="button" href="#">Subscribe on YouTube</a>
+
+</section>
+
+<section class="videos" id="videos">
+<h2>Latest videos</h2>
+<div class="video-grid">
+<div class="video-card">
+<div class="thumb"></div>
+<p>Video 1</p>
+</div>
+<div class="video-card">
+    <div class="thumb"></div>
+    <p>Video 2</p>
+</div>
+<div class="video-card">
+    <div class="thumb"></div>
+    <p>Video 3</p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+ <h2>About</h2>
+ <p> Work, money, training, and real lessons. Quiet flex.</p>
+
+</section>
+
+<footer class="footer" id="contact">
+ <P>&copy; 2026 El Amriki</P>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
+
+ 
+
